@@ -1,3 +1,5 @@
+End Point : https://developer.riotgames.com/apis#tft-match-v1/GET_getMatch
+
 ```
 {
     "info": {
