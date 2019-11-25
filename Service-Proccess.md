@@ -1,0 +1,1 @@
+1. Get the challenger(grand master, master) league.
