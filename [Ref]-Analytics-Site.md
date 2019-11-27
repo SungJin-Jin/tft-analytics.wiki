@@ -1,0 +1,2 @@
+- https://app.mobalytics.gg/tft/set2/champions
+- https://tftactics.gg/champions
